@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Chat UI</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #121212;
+        font-family: Arial, sans-serif;
+    }
+
+    .chat-box {
+        width: 320px;
+        height: 450px;
+        background: #1e1e1e;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+        overflow: hidden;
+        color: #fff;
+    }
+
+    .chat-header {
+        padding: 15px;
+        background: #ff4b2b;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .chat-body {
+        flex: 1;
+        padding: 15px;
+        overflow-y: auto;
+    }
+
+    .message {
+        max-width: 75%;
+        padding: 10px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .left {
+        background: #333;
+        align-self: flex-start;
+    }
+
+    .right {
+        background: #ff4b2b;
+        align-self: flex-end;
+    }
+
+    .chat-footer {
+        display: flex;
+        padding: 10px;
+        background: #222;
+    }
+
+    .chat-footer input {
+        flex: 1;
+        padding: 8px;
+        border-radius: 20px;
+        border: none;
+        outline: none;
+    }
+
+    .chat-footer button {
+        margin-left: 8px;
+        padding: 8px 15px;
+        border-radius: 20px;
+        border: none;
+        background: #ff4b2b;
+        color: #fff;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="chat-box">
+    <div class="chat-header">Chat</div>
+
+    <div class="chat-body">
+        <div class="message left">Hello 👋</div>
+        <div class="message right">Hi!</div>
+        <div class="message left">How are you?</div>
+        <div class="message right">I'm fine 😊</div>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text" placeholder="Type a message...">
+        <button>Send</button>
+    </div>
+</div>
+
+</body>
+</html>
